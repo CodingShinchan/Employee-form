@@ -1,0 +1,162 @@
+body {
+    font-family: Arial, sans-serif;
+    background: white;
+    background-size: cover;
+    background-repeat: no-repeat;
+    background-position: center center;
+}
+
+#logo {
+  height: 80px;
+  width: auto;
+}
+
+.logo-text {
+    display: flex;
+    align-items: center;
+    gap: 15px;
+    padding: 20px;
+    background-color: black;
+    flex-wrap: wrap;
+}
+
+.text-block {
+  display: flex;
+  flex-direction: column;
+  line-height: 1.2;
+}
+
+.acolyte {
+  font-size: 30px;
+  font-weight: bold;
+  color: #004aad;
+}
+
+.technology {
+  font-size: 18px;
+  color: #333;
+}
+
+.card {
+    height: 350px;
+    width: 500px;
+    padding: 20px;
+    margin: auto;
+    background-color: antiquewhite;
+    border-radius: 20px;
+}
+
+.block {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+}
+
+.container {
+    max-width: 400px;
+    background:white;
+    padding: 20px;
+    margin: auto;
+    border-radius: 10px;
+    box-shadow: 0 0 20px black;
+    margin-top: 30px;
+}
+
+input {
+    width: 100%;
+    padding: 10px;
+    margin: 8px 0;
+    box-sizing: border-box;
+}
+
+button {
+    padding: 10px;
+    background-color: #4CAF50;
+    color: white;
+    border-radius: 10px;
+    cursor: pointer;
+    width: 100%;
+    font-size: 16px;
+}
+
+ul {
+    list-style-type: none;
+    display: flex;
+    gap: 30px;
+    padding: 10px;
+}
+
+ul li a {
+    color: white;
+}
+
+.footer {
+    background-color: #10162f;
+    color: #f1f1f1;
+    padding: 40px 20px 20px;
+    font-family: 'Arial', sans-serif;
+    margin-top: 50px;
+}
+
+.footer-container {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-between;
+    gap: 30px;
+    max-width: 1200px;
+    margin: auto;
+}
+
+.footer-section {
+    flex: 1 1 250px;
+    min-width: 250px;
+}
+
+.footer-section h3 {
+    font-size: 20px;
+    margin-bottom: 15px;
+    color: #4CAF50;
+}
+
+.footer-section p, .footer-section li, .footer-section a {
+    font-size: 14px;
+    color: #ccc;
+    line-height: 1.6;
+}
+
+.footer-section a {
+    text-decoration: none;
+    color: #ccc;
+    transition: color 0.3s ease;
+}
+
+.footer-section a:hover {
+    color: #4CAF50;
+}
+
+.footer-section ul {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+}
+
+.footer-section ul li {
+    margin-bottom: 8px;
+}
+
+.footer-bottom {
+    text-align: center;
+    padding-top: 20px;
+    font-size: 13px;
+    color: #888;
+    border-top: 1px solid #2c2f45;
+}
+
+.success-message {
+    background-color: #f0fff5;
+    padding: 25px;
+    border-left: 6px solid #4CAF50;
+    font-size: 16px;
+    margin-top: 20px;
+    box-shadow: 0px 0px 15px rgba(0,0,0,0.1);
+    color: #333;
+}

@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Employee Form</title>
+    <link rel="stylesheet" href="index.css">
+    <script src="https://cdn.jsdelivr.net/npm/@popperjs/core@2.11.8/dist/umd/popper.min.js"
+        integrity="sha384-I7E8VVD/ismYTF4hNIPjVp/Zjvgyol6VFvRkX/vR+Vc4jQkC+hVqc2pM8ODewa9r"
+        crossorigin="anonymous"></script>
+</head>
+
+<body>
+    <div class="logo-text">
+        <img src="AcolyteTechnologies_LOGO.avif" alt="acolyte logo" id="logo">
+    </div>
+
+    <div class="block">
+        <div class="card" style="width: 18rem;">
+            <img src="download.jpg" class="card-img-top" alt="...">
+            <div class="card-body">
+                <h5 class="card-title">Innovation & Intigrity</h5>
+                <p class="card-text">
+                    We embrace creativity to deliver impactful and forward-thinking solutions.
+                    AND We uphold transparency and ethical values as the foundation of our work.
+                </p>
+                <a href="#" class="btn btn-primary">click me</a>
+            </div>
+        </div>
+
+        <div class="container">
+            <h2>Employee Registration</h2>
+
+            <form id="employeeForm">
+                <label for="name">Name
+                    <input type="text" id="name" placeholder="Enter Name" required>
+                </label>
+                <label for="sim">Sim card
+                    <input type="text" id="sim" placeholder="Sim card" required>
+                </label>
+                <label for="email">Mail
+                    <input type="email" id="email" placeholder="Enter Email" required>
+                </label>
+                <label for="offemail">Official mail
+                    <input type="email" id="offemail" placeholder="Enter Email" required>
+                </label>
+                <label for="doj">Date of join
+                    <input type="date" id="doj" placeholder="Date of Joining" required>
+                </label>
+                <label for="mobile">Mobile
+                    <input type="tel" id="mobile" placeholder="Office Number" required pattern="[0-9]{10}">
+                </label>
+                <label for="phone">Phone
+                    <input type="tel" id="phone" placeholder="Phone Number" required pattern="[0-9]{10}">
+                </label>
+                <button type="submit">Submit</button>
+            </form>
+
+            <div class="result" id="result"></div>
+        </div>
+    </div>
+
+    <footer class="footer">
+        <div class="footer-container">
+            <div class="footer-section">
+                <h3>About</h3>
+                <p>We at Acolyte Technology aim to deliver high-quality tech solutions with innovation and integrity.</p>
+            </div>
+            <div class="footer-section">
+                <h3>Contact</h3>
+                <p>Email: info@acolyte.tech</p>
+                <p>Phone: +91-9982636974</p>
+                <p>Address: Rajasthan, India</p>
+            </div>
+            <div class="footer-section">
+                <h3>Quick Links</h3>
+                <ul>
+                    <li><a href="#">Home</a></li>
+                    <li><a href="#">About</a></li>
+                    <li><a href="#">Contact</a></li>
+                    <li><a href="feedback.html">Feedback</a></li>
+                </ul>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>&copy; 2025 Acolyte Technology. All Rights Reserved.</p>
+        </div>
+    </footer>
+
+    <!-- External script file -->
+    <script src="script.js"></script>
+</body>
+</html>
